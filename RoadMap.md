@@ -11,6 +11,8 @@ To do soon
 * feature: stop button
 * feature: rewind (home) button
 * testing: make sure OSC sending works well
+* feature: visual indication that a cue is running
+* feature: visually show elapsed time for a cue's pre_wait and post_wait
 
 
 To do later
