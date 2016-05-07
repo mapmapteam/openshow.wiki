@@ -12,6 +12,8 @@ To do soon
 * testing: make sure OSC sending works well
 * feature: visual indication that a cue is running
 * feature: visually show elapsed time for a cue's pre_wait and post_wait
+* feature: keyboard controls
+* feature: osc controls
 
 To do later
 -----------
@@ -19,7 +21,8 @@ To do later
 * feature: save the cue sheet
 * feature: delete cues
 * feature: edit cue properties (with an inspector or dialog) 
-
+* feature: allow to bind specific keys to a cue
+* feature: allow to bind specific MIDI notes or controls to a cue
 To think about
 --------------
 * rename the software?
